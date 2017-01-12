@@ -10,3 +10,8 @@
 ```
 
 test  (http://test.com)
+[링크](http://example.com "링크제목").
+	
+*기울여쓰기(italic)* _기울여쓰기(italic)_
+**굵게쓰기(bold)** __굵게쓰기(bold)__
+
